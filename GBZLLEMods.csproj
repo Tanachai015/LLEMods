@@ -1,0 +1,123 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <LangVersion>10.0</LangVersion>
+    <AssemblyName>GBZLLEMods</AssemblyName>
+    <RootNamespace>GBZLLEMods</RootNamespace>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <OutputType>Library</OutputType>
+  </PropertyGroup>
+
+<ItemGroup>
+    <!-- === BepInEx Core References === -->
+    <Reference Include="BepInEx.Core">
+      <HintPath>/Users/macbook/Downloads/Steam/steamapps/Story of Seasons Grand Bazaar/BepInEx/core/BepInEx.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="BepInEx.Unity.IL2CPP">
+      <HintPath>/Users/macbook/Downloads/Steam/steamapps/Story of Seasons Grand Bazaar/BepInEx/core/BepInEx.Unity.IL2CPP.dll</HintPath>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>/Users/macbook/Downloads/Steam/steamapps/Story of Seasons Grand Bazaar/BepInEx/core/0Harmony.dll</HintPath>
+    </Reference>
+    <Reference Include="BepInEx.Unity.IL2CPP">
+      <HintPath>/Users/macbook/Downloads/Steam/steamapps/Story of Seasons Grand Bazaar/BepInEx/core/BepInEx.Unity.IL2CPP.dll</HintPath>
+    </Reference>
+    <Reference Include="HarmonyLib">
+      <HintPath>/Users/macbook/Downloads/Steam/steamapps/Story of Seasons Grand Bazaar/BepInEx/core/0Harmony.dll</HintPath>
+    </Reference>
+
+    <!-- === Unity Engine Core === -->
+    <Reference Include="UnityEngine">
+      <HintPath>/Users/macbook/Downloads/Steam/steamapps/Story of Seasons Grand Bazaar/BepInEx/interop/UnityEngine.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>/Users/macbook/Downloads/Steam/steamapps/Story of Seasons Grand Bazaar/BepInEx/interop/UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>/Users/macbook/Downloads/Steam/steamapps/Story of Seasons Grand Bazaar/BepInEx/interop/UnityEngine.PhysicsModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.InputLegacyModule">
+      <HintPath>/Users/macbook/Downloads/Steam/steamapps/Story of Seasons Grand Bazaar/BepInEx/interop/UnityEngine.InputLegacyModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.JSONSerializeModule">
+      <HintPath>/Users/macbook/Downloads/Steam/steamapps/Story of Seasons Grand Bazaar/BepInEx/interop/UnityEngine.JSONSerializeModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.IMGUIModule">
+      <HintPath>/Users/macbook/Downloads/Steam/steamapps/Story of Seasons Grand Bazaar/BepInEx/interop/UnityEngine.IMGUIModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AnimationModule">
+      <HintPath>/Users/macbook/Downloads/Steam/steamapps/Story of Seasons Grand Bazaar/BepInEx/unity-libs/UnityEngine.AnimationModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+
+    <Reference Include="Il2CppInterop.Runtime">
+      <HintPath>/Users/macbook/Downloads/Steam/steamapps/Story of Seasons Grand Bazaar/BepInEx/core/Il2CppInterop.Runtime.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Il2Cppmscorlib">
+      <HintPath>/Users/macbook/Downloads/Steam/steamapps/Story of Seasons Grand Bazaar/BepInEx/interop/Il2Cppmscorlib.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>/Users/macbook/Downloads/Steam/steamapps/Story of Seasons Grand Bazaar/BepInEx/interop/UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.IMGUIModule">
+      <HintPath>/Users/macbook/Downloads/Steam/steamapps/Story of Seasons Grand Bazaar/BepInEx/interop/UnityEngine.IMGUIModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TextRenderingModule">
+      <HintPath>/Users/macbook/Downloads/Steam/steamapps/Story of Seasons Grand Bazaar/BepInEx/interop/UnityEngine.TextRenderingModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <!-- บางเกมต้องใช้ด้วย (ไม่เสมอไป) -->
+    <Reference Include="UnityEngine.TextCoreTextEngineModule">
+      <HintPath>/Users/macbook/Downloads/Steam/steamapps/Story of Seasons Grand Bazaar/BepInEx/unity-libs/UnityEngine.TextCoreTextEngineModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+
+    <!-- Canvas / CanvasScaler / GraphicRaycaster -->
+    <Reference Include="UnityEngine.UIModule">
+      <HintPath>/Users/macbook/Downloads/Steam/steamapps/Story of Seasons Grand Bazaar/BepInEx/interop/UnityEngine.UIModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>/Users/macbook/Downloads/Steam/steamapps/Story of Seasons Grand Bazaar/BepInEx/interop/UnityEngine.UI.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+
+    <!-- เผื่อฟอนต์ (Font) บางโปรเจกต์ต้องใช้ -->
+    <Reference Include="UnityEngine.TextRenderingModule">
+      <HintPath>/Users/macbook/Downloads/Steam/steamapps/Story of Seasons Grand Bazaar/BepInEx/interop/UnityEngine.TextRenderingModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+
+    <Reference Include="Unity.TextMeshPro">
+      <HintPath>/Users/macbook/Downloads/Steam/steamapps/Story of Seasons Grand Bazaar/BepInEx/interop/Unity.TextMeshPro.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TextCoreFontEngineModule">
+      <HintPath>/Users/macbook/Downloads/Steam/steamapps/Story of Seasons Grand Bazaar/BepInEx/interop/UnityEngine.TextCoreFontEngineModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TextCoreTextEngineModule">
+      <HintPath>/Users/macbook/Downloads/Steam/steamapps/Story of Seasons Grand Bazaar/BepInEx/interop/UnityEngine.TextCoreTextEngineModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+
+    <Reference Include="UnityEngine.AssetBundleModule">
+      <HintPath>/Users/macbook/Downloads/Steam/steamapps/Story of Seasons Grand Bazaar/BepInEx/interop/UnityEngine.AssetBundleModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+
+  </ItemGroup>
+</Project>
